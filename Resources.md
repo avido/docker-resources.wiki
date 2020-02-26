@@ -3,8 +3,8 @@
 https://medium.com/@backslash112/start-a-remote-mysql-server-with-docker-quickly-9fdff22d23fd
 
 # Container related
-Show containers
+Show containers\
 `docker ps -a`
 
-Remove inactive/quitted containers
+Remove inactive/quitted containers\
 `docker rm $(docker ps -a -q) -f`
