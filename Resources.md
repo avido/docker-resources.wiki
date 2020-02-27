@@ -10,6 +10,9 @@ Import mysql dump to docker instance\
 Show containers\
 `docker ps -a`
 
+Stop All containers\
+`docker container stop $(docker ps -a -q) -f`
+
 Remove inactive/quitted containers\
 `docker rm $(docker ps -a -q) -f`
 
