@@ -21,3 +21,5 @@ Remove docker container with volumes (if passwords changed for mysql and you can
 
 # Production
 https://blog.cloud66.com/9-crtitical-decisions-needed-to-run-docker-in-production/
+
+https://nickjanetakis.com/blog/docker-tip-55-creating-read-only-containers
