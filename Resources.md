@@ -16,5 +16,8 @@ Stop All containers\
 Remove inactive/quitted containers\
 `docker rm $(docker ps -a -q) -f`
 
+Remove docker container with volumes (if passwords changed for mysql and you can't login this mostly helps)\
+`docker-compose rm -v`
+
 # Production
 https://blog.cloud66.com/9-crtitical-decisions-needed-to-run-docker-in-production/
