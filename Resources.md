@@ -19,6 +19,9 @@ Remove inactive/quitted containers\
 Remove docker container with volumes (if passwords changed for mysql and you can't login this mostly helps)\
 `docker-compose rm -v`
 
+Prune everything...\
+docker system prune --volumes
+
 # Production
 https://blog.cloud66.com/9-crtitical-decisions-needed-to-run-docker-in-production/
 
