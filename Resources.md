@@ -8,3 +8,6 @@ Show containers\
 
 Remove inactive/quitted containers\
 `docker rm $(docker ps -a -q) -f`
+
+# Production
+https://blog.cloud66.com/9-crtitical-decisions-needed-to-run-docker-in-production/
