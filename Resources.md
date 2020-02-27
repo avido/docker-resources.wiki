@@ -2,7 +2,7 @@
 
 https://medium.com/@backslash112/start-a-remote-mysql-server-with-docker-quickly-9fdff22d23fd
 
-Import mysql dump to docker instance
+Import mysql dump to docker instance\
 `docker exec -i mysql_container mysql -uroot -psecret mysql < db.sql`
 
 
