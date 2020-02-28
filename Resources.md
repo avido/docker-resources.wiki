@@ -26,3 +26,8 @@ docker system prune --volumes
 https://blog.cloud66.com/9-crtitical-decisions-needed-to-run-docker-in-production/
 
 https://nickjanetakis.com/blog/docker-tip-55-creating-read-only-containers
+
+
+# Useful commands
+
+https://dev.to/aduranil/10-docker-compose-and-docker-commands-that-are-useful-for-active-development-22f9?utm_source=additional_box&utm_medium=internal&utm_campaign=regular&booster_org=
